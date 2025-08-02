@@ -94,10 +94,22 @@ const HeroSection = ({ profile }) => {
         </div>
       </div>
 
-      {/* Floating neon orbs */}
+      {/* Floating neon orbs and funny frog */}
       <div className="absolute top-20 left-10 w-4 h-4 bg-cyan-400 rounded-full animate-bounce glow-cyan"></div>
       <div className="absolute bottom-20 right-10 w-6 h-6 bg-pink-500 rounded-full animate-pulse glow-pink"></div>
       <div className="absolute top-1/2 right-20 w-3 h-3 bg-purple-500 rounded-full animate-ping glow-purple"></div>
+      
+      {/* Funny Frog Easter Egg */}
+      <div className="absolute bottom-10 left-10 w-16 h-16 cursor-pointer hover:scale-110 transition-transform duration-300 animate-bounce" 
+           onClick={() => alert('🐸 Ribbit! You found the neon frog! 🐸')}
+           title="Click the frog!">
+        <img 
+          src="https://images.unsplash.com/photo-1545006398-2cf47cd87b90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxmcm9nfGVufDB8fHx8MTc1NDE1MjkyOXww&ixlib=rb-4.1.0&q=85"
+          alt="Funny Neon Frog"
+          className="w-full h-full rounded-full object-cover border-2 border-green-400 glow-neon"
+          style={{ filter: 'hue-rotate(180deg) saturate(150%) brightness(120%)' }}
+        />
+      </div>
     </section>
   );
 };
