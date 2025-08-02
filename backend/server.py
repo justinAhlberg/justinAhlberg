@@ -33,7 +33,7 @@ class Profile(BaseModel):
     email: str = "christoffer.ahlberg@example.com"
     github: str = "https://github.com/christoffer-ahlberg"
     linkedin: str = "https://linkedin.com/in/christoffer-ahlberg"
-    instagram: str = "https://instagram.com/christoffer_ahlberg"
+    instagram: str = "https://instagram.com/lillabloggen10012024"
     location: str = "Stockholm, Sweden"
     created_at: datetime = Field(default_factory=datetime.utcnow)
 
