@@ -201,6 +201,13 @@ async def initialize_data():
             "image_url": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=400&fit=crop"
         },
         {
+            "title": "FrogChat - Ribbit Social Network",
+            "description": "A playful social networking app for amphibian enthusiasts with real-time messaging, frog identification features, and pond location sharing.",
+            "tech_stack": ["React Native", "Node.js", "Socket.io", "AI Vision"],
+            "featured": True,
+            "image_url": "https://images.unsplash.com/photo-1545006398-2cf47cd87b90?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxmcm9nfGVufDB8fHx8MTc1NDE1MjkyOXww&ixlib=rb-4.1.0&q=85"
+        },
+        {
             "title": "E-Commerce Platform",
             "description": "Full-stack e-commerce solution with user authentication, payment integration, and admin dashboard.",
             "tech_stack": ["React", "Node.js", "PostgreSQL", "Stripe API"],
