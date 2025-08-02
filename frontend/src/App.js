@@ -148,6 +148,14 @@ const AboutSection = ({ profile }) => {
                 >
                   <span className="text-blue-400">LinkedIn</span>
                 </a>
+                <a 
+                  href={profile?.instagram || '#'} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="neon-link px-6 py-3 border border-pink-500/50 rounded-lg"
+                >
+                  <span className="text-pink-400">Instagram</span>
+                </a>
               </div>
             </div>
 
